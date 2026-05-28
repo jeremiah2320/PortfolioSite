@@ -1,0 +1,9 @@
+# Upload Your Photo Here
+
+Please upload your personal photo to this folder with one of these names:
+- profile.jpg
+- profile.png
+- jeremiah.jpg
+- jeremiah.png
+
+Then let me know the filename so I can update the code to use your image.

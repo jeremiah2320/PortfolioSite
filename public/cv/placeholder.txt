@@ -1,0 +1,27 @@
+# Upload Your CV Here
+
+Please upload your CV/Resume PDF file to this folder with one of these names:
+- CV.pdf
+- Resume.pdf
+- Jeremiah-ThankGod-CV.pdf
+
+Once uploaded, the "Download CV" buttons on the website will allow visitors to download your CV.
+
+## How to Upload:
+
+### Option 1: Manual Upload
+1. Save your CV as a PDF file
+2. Name it: CV.pdf (or any name you prefer)
+3. Place it in this folder: public/cv/
+4. Let me know the filename so I can update the code
+
+### Option 2: Share a Download Link
+1. Upload your CV to Google Drive, Dropbox, or any file hosting service
+2. Get a direct download link
+3. Share the link with me
+4. I'll update the code to use that link
+
+## File Recommendations:
+- Format: PDF (recommended)
+- File size: Keep under 5MB for faster downloads
+- Filename: Use a professional name like "Jeremiah-ThankGod-CV.pdf"
